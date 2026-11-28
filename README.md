@@ -1,24 +1,8 @@
-### ✨ About Me
+### Hi, I'm Kyriaki Georgiou 👋
 
-- 👋 Hi, I’m Kyriaki Georgiou
+**Machine Learning Engineer** specializing in production LLM systems, low-latency inference, and industrial computer vision.
 
-- 🎓 I hold a BSc in Computer Science and an MSc in Artificial Intelligence
-
-- 💼 I’m currently working as a Computer Vision & Machine Learning Engineer in Manchester, UK
-
-- 👀 My interests include Artificial Intelligence, Computer Vision, Machine Learning, and NLP
-
-- 🌱 I’m constantly learning about representation learning, deep learning, and text mining
-
-- 🚀 I enjoy working on real-world AI applications, especially in image analysis and defect detection
-
-- 🛠️ Skills / Tech Stack: Python, C++, PyTorch/TensorFlow, OpenCV, CUDA
-
-- 📫 How to reach me: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kyriaki-georgiou-cs)
-
-
-
-<!---
-KyriakiGeorgiou/KyriakiGeorgiou is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🔭 **Currently:** Building multi-tenant RAG architectures, agentic AI workflows (`PydanticAI`, `FastAPI`), and self-hosted LLM inference infrastructure (`vLLM`, `NVIDIA Triton`, `Kubernetes`) at **ConnexAI**.
+- ⚙️ **Previously:** Led real-time C++/CUDA computer vision defect detection systems for live manufacturing lines (awarded **Innovate UK "Outstanding"**).
+- 🛠️ **Core Stack:** Python, C++, CUDA, PyTorch, vLLM, Triton, PydanticAI, FastAPI, Docker, Kubernetes, AWS, OpenTelemetry.
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com) | `kiriakigeorgiou2@gmail.com`
